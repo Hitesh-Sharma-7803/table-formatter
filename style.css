@@ -12,6 +12,7 @@ html,body{
     width: 1920px;
     background-color: #ff0000;
     opacity: 1;
+    
 }
 .frame{
     height: 720px;
@@ -21,16 +22,21 @@ html,body{
     position: relative;
     top: 20px;
     left: 30px;
-    overflow: auto;
+    /* overflow: auto; */
+    overflow: hidden;
+    
 }
 table{
     width: 100%;
+    border-collapse: collapse;
+    
 }
 /* tbody{
     position: absolute;
     left: 0;
-    bottom: 0;
+    top: 10;
 } */
+
 thead tr{
    font-family: Arial, Helvetica, sans-serif;
    font-size: 26px;
@@ -38,15 +44,24 @@ thead tr{
    background-color: #497cab;
    opacity: 1;
    font-weight: bold;
+   
+   
 }
 tbody tr{
+    
     font-family: Arial, Helvetica, sans-serif;
     font-size: 24px;
     font-weight: normal;
     color: #000000;
     background-color: #ffffff;
     opacity: 1;
+    
 }
+th,td{
+    padding: 8px 14px;
+    
+}
+
 tbody tr:nth-child(even){
     font-family: Arial, Helvetica, sans-serif;
     font-size: 24px;
